@@ -1,0 +1,240 @@
+{
+    "platform": "Instagram",
+    "campaigns": {
+        "f8040aef-47da-42a6-8fc8-02b2258eaba7": {
+            "name": "Summer Holidays",
+            "username": "abhishek28.rewa",
+            "location": "Africa",
+            "metrics": {
+                "impressions": 6305,
+                "clicks": 854,
+                "cost": 630.27,
+                "conversions": 70,
+                "ctr": 3.04,
+                "cpc": 1.75,
+                "cpm": 50.95,
+                "conversion_rate": 22.85,
+                "roi": 2.5,
+                "sentiment_score": 0.43,
+                "forecast_data": {
+                    "projected_roi": 2.2,
+                    "projected_conversions": 472,
+                    "confidence_score": "82%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 200000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Gamers",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 72,
+                        "Female": 28
+                    },
+                    "age_distribution": {
+                        "18-24": 45,
+                        "25-34": 35,
+                        "35-44": 15,
+                        "45+": 5
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Winner",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "1385f09a-0a54-465d-b70f-f02f628a322c": {
+            "name": "Summer Solistis",
+            "username": "abhishek.tiwari",
+            "location": "Asia",
+            "metrics": {
+                "impressions": 7062,
+                "clicks": 484,
+                "cost": 263.1,
+                "conversions": 63,
+                "ctr": 2.91,
+                "cpc": 1.72,
+                "cpm": 25.51,
+                "conversion_rate": 6.31,
+                "roi": 2.38,
+                "sentiment_score": 0.86,
+                "forecast_data": {
+                    "projected_roi": 2.8,
+                    "projected_conversions": 239,
+                    "confidence_score": "77%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 299997.0,
+                "target_audience": 2000,
+                "audience_insight": {
+                    "primary_segment": "Professionals",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 47,
+                        "Female": 53
+                    },
+                    "age_distribution": {
+                        "18-24": 10,
+                        "25-34": 36,
+                        "35-44": 30,
+                        "45+": 24
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Winner",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "1dc305e3-0fc1-463d-8f96-c42eef8d4402": {
+            "name": "Big Billion Days",
+            "username": "abhishek28.rewa",
+            "location": "South America",
+            "metrics": {
+                "impressions": 2289,
+                "clicks": 951,
+                "cost": 487.07,
+                "conversions": 107,
+                "ctr": 1.12,
+                "cpc": 1.73,
+                "cpm": 62.78,
+                "conversion_rate": 16.16,
+                "roi": 3.3,
+                "sentiment_score": 0.62,
+                "forecast_data": {
+                    "projected_roi": 3.2,
+                    "projected_conversions": 65,
+                    "confidence_score": "66%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 99999.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Tech Enthusiasts",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 38,
+                        "Female": 62
+                    },
+                    "age_distribution": {
+                        "18-24": 18,
+                        "25-34": 40,
+                        "35-44": 29,
+                        "45+": 13
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Active",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "baae1689-1859-4a6a-8061-b34dc1681a51": {
+            "name": "winter sales",
+            "username": "SAMALKAR",
+            "location": "Africa",
+            "metrics": {
+                "impressions": 5098,
+                "clicks": 1151,
+                "cost": 243.65,
+                "conversions": 39,
+                "ctr": 1.85,
+                "cpc": 2.24,
+                "cpm": 39.19,
+                "conversion_rate": 21.78,
+                "roi": 2.84,
+                "sentiment_score": 0.63,
+                "forecast_data": {
+                    "projected_roi": 2.9,
+                    "projected_conversions": 366,
+                    "confidence_score": "68%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 50000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Tech Enthusiasts",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 59,
+                        "Female": 41
+                    },
+                    "age_distribution": {
+                        "18-24": 14,
+                        "25-34": 26,
+                        "35-44": 15,
+                        "45+": 45
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Winner",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "e91114cb-149b-4e6c-9393-09941807de97": {
+            "name": "Offers",
+            "username": "abhishek28.rewa",
+            "location": "Australia",
+            "metrics": {
+                "impressions": 5023,
+                "clicks": 722,
+                "cost": 806.31,
+                "conversions": 91,
+                "ctr": 1.26,
+                "cpc": 2.06,
+                "cpm": 65.17,
+                "conversion_rate": 16.89,
+                "roi": 2.08,
+                "sentiment_score": 0.65,
+                "forecast_data": {
+                    "projected_roi": 1.6,
+                    "projected_conversions": 260,
+                    "confidence_score": "91%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 10000.0,
+                "target_audience": 100,
+                "audience_insight": {
+                    "primary_segment": "Tech Enthusiasts",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 49,
+                        "Female": 51
+                    },
+                    "age_distribution": {
+                        "18-24": 14,
+                        "25-34": 45,
+                        "35-44": 31,
+                        "45+": 10
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Active",
+                    "Ad 2": "Testing"
+                }
+            }
+        }
+    }
+}

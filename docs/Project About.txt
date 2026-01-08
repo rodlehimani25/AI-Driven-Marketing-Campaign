@@ -1,0 +1,23 @@
+Project About:
+
+
+AI-Driven Marketing Campaign
+
+This project help companies to enhance their marketing strategy. platform is basically used by the marketing team or marketing manager, data analyst. Instead of marketing managers doing everything manually, AI helps take smarter decisions.
+
+helps to decide who to target, what to show, when to show, Same ads not shown to everyone as per the interest is shown.
+
+The idea is about we can create campaign (it is basically a product marketing over multiple platforms)
+and data collected from multiple platforms
+and on the basis of that (ai analyzes the data and give recommendation or suggestions), ai take smarter decisions.
+
+
+Lets take example 
+Flipkart wants to sell shoes, Wireless Earphones during big billion Days sale
+
+AI will analyze the campaign activity , how many clicks, impression, and all its getting
+user that viewed, user added to customer but didn't buy
+on the basis of age, location like that
+and on the basis of that AI will decide that where to increase the campaign budget, whom to show the ads, when to show.
+
+this will reduce the cost and give better results.

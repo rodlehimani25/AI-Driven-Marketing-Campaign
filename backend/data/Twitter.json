@@ -1,0 +1,52 @@
+{
+    "platform": "Twitter",
+    "campaigns": {
+        "81d7e4c2-e8e1-4104-a09a-9c85c8fd2abb": {
+            "name": "Winter Offers",
+            "username": "abhishek28.rewa",
+            "location": "Asia",
+            "metrics": {
+                "impressions": 6238,
+                "clicks": 1425,
+                "cost": 280.48,
+                "conversions": 106,
+                "ctr": 2.43,
+                "cpc": 2.42,
+                "cpm": 79.45,
+                "conversion_rate": 10.01,
+                "roi": 2.01,
+                "sentiment_score": 0.54,
+                "forecast_data": {
+                    "projected_roi": 4.1,
+                    "projected_conversions": 446,
+                    "confidence_score": "87%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 100000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Fashionistas",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 45,
+                        "Female": 55
+                    },
+                    "age_distribution": {
+                        "18-24": 25,
+                        "25-34": 35,
+                        "35-44": 28,
+                        "45+": 12
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Winner",
+                    "Ad 2": "Testing"
+                }
+            }
+        }
+    }
+}

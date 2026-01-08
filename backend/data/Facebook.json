@@ -1,0 +1,146 @@
+{
+    "platform": "Facebook",
+    "campaigns": {
+        "81d7e4c2-e8e1-4104-a09a-9c85c8fd2abb": {
+            "name": "Winter Offers",
+            "username": "abhishek28.rewa",
+            "location": "Europe",
+            "metrics": {
+                "impressions": 3299,
+                "clicks": 1127,
+                "cost": 411.59,
+                "conversions": 56,
+                "ctr": 3.45,
+                "cpc": 1.23,
+                "cpm": 70.94,
+                "conversion_rate": 21.58,
+                "roi": 2.11,
+                "sentiment_score": 0.78,
+                "forecast_data": {
+                    "projected_roi": 1.9,
+                    "projected_conversions": 382,
+                    "confidence_score": "88%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 100000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Tech Enthusiasts",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 62,
+                        "Female": 38
+                    },
+                    "age_distribution": {
+                        "18-24": 18,
+                        "25-34": 42,
+                        "35-44": 30,
+                        "45+": 10
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Winner",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "1385f09a-0a54-465d-b70f-f02f628a322c": {
+            "name": "Summer Solistis",
+            "username": "abhishek.tiwari",
+            "location": "Europe",
+            "metrics": {
+                "impressions": 4604,
+                "clicks": 832,
+                "cost": 447.75,
+                "conversions": 71,
+                "ctr": 2.24,
+                "cpc": 1.54,
+                "cpm": 32.34,
+                "conversion_rate": 20.2,
+                "roi": 3.47,
+                "sentiment_score": 0.87,
+                "forecast_data": {
+                    "projected_roi": 1.6,
+                    "projected_conversions": 168,
+                    "confidence_score": "90%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 299997.0,
+                "target_audience": 2000,
+                "audience_insight": {
+                    "primary_segment": "Professionals",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 70,
+                        "Female": 30
+                    },
+                    "age_distribution": {
+                        "18-24": 29,
+                        "25-34": 45,
+                        "35-44": 31,
+                        "45+": -5
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Active",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "a717e010-587a-4b35-b9c0-d6babf960538": {
+            "name": "New year offers",
+            "username": "SAMALKAR",
+            "location": "Africa",
+            "metrics": {
+                "impressions": 4274,
+                "clicks": 1165,
+                "cost": 386.07,
+                "conversions": 123,
+                "ctr": 1.35,
+                "cpc": 1.5,
+                "cpm": 49.38,
+                "conversion_rate": 17.13,
+                "roi": 3.08,
+                "sentiment_score": 0.48,
+                "forecast_data": {
+                    "projected_roi": 2.6,
+                    "projected_conversions": 120,
+                    "confidence_score": "87%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 70000.0,
+                "target_audience": 15000,
+                "audience_insight": {
+                    "primary_segment": "Fashionistas",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 51,
+                        "Female": 49
+                    },
+                    "age_distribution": {
+                        "18-24": 21,
+                        "25-34": 36,
+                        "35-44": 18,
+                        "45+": 25
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Learning",
+                    "Ad 2": "Testing"
+                }
+            }
+        }
+    }
+}

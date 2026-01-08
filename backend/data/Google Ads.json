@@ -1,0 +1,99 @@
+{
+    "platform": "Google Ads",
+    "campaigns": {
+        "a717e010-587a-4b35-b9c0-d6babf960538": {
+            "name": "New year offers",
+            "username": "SAMALKAR",
+            "location": "South America",
+            "metrics": {
+                "impressions": 4325,
+                "clicks": 226,
+                "cost": 411.82,
+                "conversions": 67,
+                "ctr": 2.97,
+                "cpc": 1.45,
+                "cpm": 61.47,
+                "conversion_rate": 6.02,
+                "roi": 2.72,
+                "sentiment_score": 0.43,
+                "forecast_data": {
+                    "projected_roi": 3.4,
+                    "projected_conversions": 379,
+                    "confidence_score": "74%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 70000.0,
+                "target_audience": 15000,
+                "audience_insight": {
+                    "primary_segment": "Fashionistas",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 46,
+                        "Female": 54
+                    },
+                    "age_distribution": {
+                        "18-24": 20,
+                        "25-34": 29,
+                        "35-44": 25,
+                        "45+": 26
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Learning",
+                    "Ad 2": "Testing"
+                }
+            }
+        },
+        "e91114cb-149b-4e6c-9393-09941807de97": {
+            "name": "Offers",
+            "username": "abhishek28.rewa",
+            "location": "Asia",
+            "metrics": {
+                "impressions": 7744,
+                "clicks": 357,
+                "cost": 511.65,
+                "conversions": 78,
+                "ctr": 3.09,
+                "cpc": 1.21,
+                "cpm": 54.09,
+                "conversion_rate": 12.72,
+                "roi": 2.82,
+                "sentiment_score": 0.51,
+                "forecast_data": {
+                    "projected_roi": 4.2,
+                    "projected_conversions": 333,
+                    "confidence_score": "91%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 10000.0,
+                "target_audience": 100,
+                "audience_insight": {
+                    "primary_segment": "Tech Enthusiasts",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 36,
+                        "Female": 64
+                    },
+                    "age_distribution": {
+                        "18-24": 34,
+                        "25-34": 35,
+                        "35-44": 29,
+                        "45+": 2
+                    }
+                },
+                "detailed_stats": {
+                    "Ad 1": "Active",
+                    "Ad 2": "Testing"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,341 @@
+{
+    "platform": "Email",
+    "campaigns": {
+        "81d7e4c2-e8e1-4104-a09a-9c85c8fd2abb": {
+            "name": "Winter Offers",
+            "username": "abhishek28.rewa",
+            "location": "Australia",
+            "metrics": {
+                "impressions": 2102,
+                "clicks": 778,
+                "cost": 207.91,
+                "conversions": 50,
+                "ctr": 3.96,
+                "cpc": 1.03,
+                "cpm": 104.73,
+                "conversion_rate": 9.08,
+                "roi": 3.23,
+                "sentiment_score": 0.83,
+                "forecast_data": {
+                    "projected_roi": 3.9,
+                    "projected_conversions": 352,
+                    "confidence_score": "85%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 100000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "High-Value",
+                    "top_region": "Global",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 55,
+                        "Female": 45
+                    },
+                    "age_distribution": {
+                        "18-24": 12,
+                        "25-34": 28,
+                        "35-44": 40,
+                        "45+": 20
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "28%",
+                    "Click Rate": "6%"
+                }
+            }
+        },
+        "f8040aef-47da-42a6-8fc8-02b2258eaba7": {
+            "name": "Summer Holidays",
+            "username": "abhishek28.rewa",
+            "location": "Australia",
+            "metrics": {
+                "impressions": 1513,
+                "clicks": 585,
+                "cost": 486.7,
+                "conversions": 16,
+                "ctr": 2.81,
+                "cpc": 1.36,
+                "cpm": 71.61,
+                "conversion_rate": 9.04,
+                "roi": 2.34,
+                "sentiment_score": 0.61,
+                "forecast_data": {
+                    "projected_roi": 2.9,
+                    "projected_conversions": 273,
+                    "confidence_score": "81%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 200000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Loyal",
+                    "top_region": "Global",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 42,
+                        "Female": 58
+                    },
+                    "age_distribution": {
+                        "18-24": 20,
+                        "25-34": 35,
+                        "35-44": 30,
+                        "45+": 15
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "18%",
+                    "Click Rate": "5%"
+                }
+            }
+        },
+        "1385f09a-0a54-465d-b70f-f02f628a322c": {
+            "name": "Summer Solistis",
+            "username": "abhishek.tiwari",
+            "location": "Africa",
+            "metrics": {
+                "impressions": 1793,
+                "clicks": 536,
+                "cost": 120.41,
+                "conversions": 17,
+                "ctr": 2.71,
+                "cpc": 1.13,
+                "cpm": 74.13,
+                "conversion_rate": 17.44,
+                "roi": 1.87,
+                "sentiment_score": 0.91,
+                "forecast_data": {
+                    "projected_roi": 3.9,
+                    "projected_conversions": 423,
+                    "confidence_score": "70%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 299997.0,
+                "target_audience": 2000,
+                "audience_insight": {
+                    "primary_segment": "High-Value",
+                    "top_region": "Global",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 62,
+                        "Female": 38
+                    },
+                    "age_distribution": {
+                        "18-24": 33,
+                        "25-34": 38,
+                        "35-44": 26,
+                        "45+": 3
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "35%",
+                    "Click Rate": "4%"
+                }
+            }
+        },
+        "1dc305e3-0fc1-463d-8f96-c42eef8d4402": {
+            "name": "Big Billion Days",
+            "username": "abhishek28.rewa",
+            "location": "South America",
+            "metrics": {
+                "impressions": 519,
+                "clicks": 503,
+                "cost": 480.06,
+                "conversions": 37,
+                "ctr": 2.74,
+                "cpc": 1.95,
+                "cpm": 132.52,
+                "conversion_rate": 14.66,
+                "roi": 1.48,
+                "sentiment_score": 0.84,
+                "forecast_data": {
+                    "projected_roi": 4.2,
+                    "projected_conversions": 65,
+                    "confidence_score": "73%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 99999.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "Loyal",
+                    "top_region": "North America",
+                    "engagement_depth": "Low",
+                    "gender": {
+                        "Male": 39,
+                        "Female": 61
+                    },
+                    "age_distribution": {
+                        "18-24": 32,
+                        "25-34": 27,
+                        "35-44": 26,
+                        "45+": 15
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "20%",
+                    "Click Rate": "8%"
+                }
+            }
+        },
+        "baae1689-1859-4a6a-8061-b34dc1681a51": {
+            "name": "winter sales",
+            "username": "SAMALKAR",
+            "location": "Europe",
+            "metrics": {
+                "impressions": 1398,
+                "clicks": 633,
+                "cost": 251.1,
+                "conversions": 35,
+                "ctr": 3.0,
+                "cpc": 0.95,
+                "cpm": 103.55,
+                "conversion_rate": 10.86,
+                "roi": 2.06,
+                "sentiment_score": 0.62,
+                "forecast_data": {
+                    "projected_roi": 3.0,
+                    "projected_conversions": 307,
+                    "confidence_score": "73%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 50000.0,
+                "target_audience": 1000,
+                "audience_insight": {
+                    "primary_segment": "At-Risk",
+                    "top_region": "Asia",
+                    "engagement_depth": "High",
+                    "gender": {
+                        "Male": 41,
+                        "Female": 59
+                    },
+                    "age_distribution": {
+                        "18-24": 23,
+                        "25-34": 39,
+                        "35-44": 21,
+                        "45+": 17
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "21%",
+                    "Click Rate": "2%"
+                }
+            }
+        },
+        "a717e010-587a-4b35-b9c0-d6babf960538": {
+            "name": "New year offers",
+            "username": "SAMALKAR",
+            "location": "Australia",
+            "metrics": {
+                "impressions": 1133,
+                "clicks": 315,
+                "cost": 423.96,
+                "conversions": 47,
+                "ctr": 3.12,
+                "cpc": 1.79,
+                "cpm": 93.42,
+                "conversion_rate": 12.18,
+                "roi": 2.49,
+                "sentiment_score": 0.82,
+                "forecast_data": {
+                    "projected_roi": 2.3,
+                    "projected_conversions": 151,
+                    "confidence_score": "87%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 70000.0,
+                "target_audience": 15000,
+                "audience_insight": {
+                    "primary_segment": "At-Risk",
+                    "top_region": "Europe",
+                    "engagement_depth": "Medium",
+                    "gender": {
+                        "Male": 48,
+                        "Female": 52
+                    },
+                    "age_distribution": {
+                        "18-24": 14,
+                        "25-34": 44,
+                        "35-44": 17,
+                        "45+": 25
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "16%",
+                    "Click Rate": "8%"
+                }
+            }
+        },
+        "e91114cb-149b-4e6c-9393-09941807de97": {
+            "name": "Offers",
+            "username": "abhishek28.rewa",
+            "location": "Asia",
+            "metrics": {
+                "impressions": 789,
+                "clicks": 496,
+                "cost": 187.8,
+                "conversions": 24,
+                "ctr": 2.85,
+                "cpc": 0.54,
+                "cpm": 101.53,
+                "conversion_rate": 10.92,
+                "roi": 1.53,
+                "sentiment_score": 0.7,
+                "forecast_data": {
+                    "projected_roi": 3.7,
+                    "projected_conversions": 431,
+                    "confidence_score": "87%"
+                },
+                "schedule_data": {
+                    "duration_days": 30,
+                    "next_run": "",
+                    "frequency": "Daily"
+                },
+                "budget": 10000.0,
+                "target_audience": 100,
+                "audience_insight": {
+                    "primary_segment": "At-Risk",
+                    "top_region": "Global",
+                    "engagement_depth": "Low",
+                    "gender": {
+                        "Male": 37,
+                        "Female": 63
+                    },
+                    "age_distribution": {
+                        "18-24": 20,
+                        "25-34": 37,
+                        "35-44": 32,
+                        "45+": 11
+                    }
+                },
+                "detailed_stats": {
+                    "Open Rate": "35%",
+                    "Click Rate": "2%"
+                }
+            }
+        }
+    }
+}
